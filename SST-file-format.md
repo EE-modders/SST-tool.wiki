@@ -15,7 +15,7 @@ the header of the TGA is 18 bytes long
 ## The Header
 
 | Type | Name | Description ||
-| :---: | :---: | :---: ||
+| :---: | :---: | :---: | :-: |
 | u8 | delimiter | always `0x00` |
 | u8 | number of resolutions | some images are stored with multiple resolutions, when > `0x01` | (1)
 | u8 | number of tga images | number of tga images stored in the SST data block | (2)
