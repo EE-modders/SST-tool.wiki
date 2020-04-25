@@ -6,6 +6,7 @@ by zocker_160 and the help of the EE Community; special thanks to @Skies
 the SST file consists of a SST header followed by one or more TGA encoded files
 
 the header of the SST is 15 bytes long
+
 the header of the TGA is 18 bytes long
 
 ---
